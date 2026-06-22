@@ -158,6 +158,6 @@ public class BookRepository {
     public Long countAllBooks(){
         return em
                 .createQuery("SELECT COUNT(b.id) FROM Book b", Long.class)
-                .getSingleResult();
+                .getSingleResult() ;
     }
 }
